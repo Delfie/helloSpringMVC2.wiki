@@ -10,6 +10,7 @@ Welcome to the helloSpringMVC2 wiki!
 ### DAO
 * CourseDAO.java<br>
 * CourseMapper.java<br>
+
 ## View
 * home.jsp<br>
 * creditBySemester.jsp<br>
