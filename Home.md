@@ -11,7 +11,7 @@ Welcome to the helloSpringMVC2 wiki!
 * CourseDAO.java<br>
 * CourseMapper.java<br>
 
-## View
+## [View](https://github.com/Delfie/helloSpringMVC2/wiki/2.-View)
 * home.jsp<br>
 * creditBySemester.jsp<br>
 * courseListBySemester.jsp<br>
@@ -21,5 +21,5 @@ Welcome to the helloSpringMVC2 wiki!
 * registerFail.jsp<br>
 * registrationDetails.jsp<br>
 
-## Controll
+## [Controller](https://github.com/Delfie/helloSpringMVC2/wiki/2.-Controller)
 * HomeController.java
