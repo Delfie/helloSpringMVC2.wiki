@@ -1,7 +1,7 @@
 Welcome to the helloSpringMVC2 wiki!
 # 구성
 
-## [Model](https://github.com/Delfie/helloSpringMVC2/wiki/Model)
+## [Model](https://github.com/Delfie/helloSpringMVC2/wiki/1.-Model)
 * Course.java<br>
 
 ### Service
@@ -21,5 +21,5 @@ Welcome to the helloSpringMVC2 wiki!
 * registerFail.jsp<br>
 * registrationDetails.jsp<br>
 
-## [Controller](https://github.com/Delfie/helloSpringMVC2/wiki/2.-Controller)
+## [Controller](https://github.com/Delfie/helloSpringMVC2/wiki/3.-Controller)
 * HomeController.java
