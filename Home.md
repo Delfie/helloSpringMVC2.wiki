@@ -1,18 +1,20 @@
 Welcome to the helloSpringMVC2 wiki!
 # 구성
 
-## Model
+## [Model](https://github.com/Delfie/helloSpringMVC2/wiki/Model)
 * Course.java<br>
 강좌에 대한 정보가 담긴 클래스
 
 ### Service
 * CourseService.java<br>
 Controller에서 부터 DAO를 접근하기 위한 클래스
+
 ### DAO
 * CourseDAO.java<br>
 데이터베이스를 접근하기 위한 클래스
 * CourseMapper.java<br>
 Course객체의 맴버와 레코드의 필드의 매핑에 필요한 클래스
+
 ## View
 * home.jsp<br>
 처음 리퀘스트를 받는 view. 4개의 메뉴가 있고, 각 선택에 따라 다른 페이지로 이동하게 된다.
