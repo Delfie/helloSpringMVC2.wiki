@@ -1,7 +1,7 @@
 Welcome to the helloSpringMVC2 wiki!
 # 구성
 
-## [Model](https://github.com/Delfie/helloSpringMVC2/wiki/1.-Model)
+## [Model](https://github.com/Delfie/helloSpringMVC2/wiki/1.-Model) and [Service, DAO](https://github.com/Delfie/helloSpringMVC2/wiki/1.-Model)
 * Course.java<br>
 
 ### Service
