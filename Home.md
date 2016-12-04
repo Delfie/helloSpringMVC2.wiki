@@ -23,3 +23,4 @@ Welcome to the helloSpringMVC2 wiki!
 
 ## [Controller](https://github.com/Delfie/helloSpringMVC2/wiki/3.-Controller)
 * HomeController.java
+* CourseController.java
